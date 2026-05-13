@@ -1,0 +1,17 @@
+D:\proj\STL-Slicer-Demo-master\Kyrsova\bin\Debug\Kyrsova.exe.config
+D:\proj\STL-Slicer-Demo-master\Kyrsova\bin\Debug\Kyrsova.exe
+D:\proj\STL-Slicer-Demo-master\Kyrsova\bin\Debug\Kyrsova.pdb
+D:\proj\STL-Slicer-Demo-master\Kyrsova\bin\Debug\HelixToolkit.Wpf.dll
+D:\proj\STL-Slicer-Demo-master\Kyrsova\bin\Debug\HelixToolkit.Wpf.xml
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\Kyrsova.csproj.AssemblyReference.cache
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\MainWindow.baml
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\MainWindow.g.cs
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\App.g.cs
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\Kyrsova_MarkupCompile.cache
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\Kyrsova.g.resources
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\Kyrsova.Properties.Resources.resources
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\Kyrsova.csproj.GenerateResource.cache
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\Kyrsova.csproj.CoreCompileInputs.cache
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\Kyrsova.csproj.Up2Date
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\Kyrsova.exe
+D:\proj\STL-Slicer-Demo-master\Kyrsova\obj\Debug\Kyrsova.pdb
